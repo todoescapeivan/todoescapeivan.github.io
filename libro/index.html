@@ -1,109 +1,163 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>No empecé desde cero — Carlos Páez</title>
-<meta name="description" content="De la calle al negocio digital: 26 años de oficio aplicados a la automatización y la inteligencia artificial. Segunda edición, 82 páginas.">
-<link rel="stylesheet" href="/estilos.css">
+<title>No empecé desde cero — el pack de los dos libros · Carlos Páez</title>
+<meta name="description" content="Los dos libros de Carlos Páez en un pack 2x1 por Gs. 50.000: Arquitectura Inversa del Negocio Digital (31 páginas) y No empecé desde cero (82 páginas, PDF y EPUB). Entrega automática por WhatsApp.">
 <style>
-.libro{display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:start;margin:40px 0}
-.libro img{width:100%;border-radius:8px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.precio{font-size:2rem;font-weight:800;color:var(--verde)}
-.precio small{font-size:1rem;font-weight:400;color:#8aa0ad;display:block}
-.cta{display:inline-block;margin:22px 12px 0 0;padding:16px 32px;background:var(--verde);color:#04120c;font-weight:700;border-radius:8px;text-decoration:none}
-.cta.sec{background:transparent;border:2px solid var(--verde);color:var(--verde)}
-.ficha{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px;margin:28px 0}
-.ficha div{background:#0e1620;border:1px solid #1d2b38;border-radius:8px;padding:16px}
-.ficha b{display:block;color:var(--verde);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
-ul.lista{line-height:1.9}
-@media(max-width:720px){.libro{grid-template-columns:1fr}}
+  :root{ --fondo:#0A1520; --panel:#0F2029; --panel2:#122A33; --lima:#C6F24E; --oro:#D9B24C;
+         --texto:#E8EFEA; --gris:#9FB3AA; --linea:rgba(198,242,78,.22); }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{ background:var(--fondo); color:var(--texto);
+        font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+        line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 20px; }
+  header{ background:var(--panel); border-bottom:1px solid var(--linea); padding:16px 0; }
+  header .wrap{ display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  .marca{ font-size:13px; letter-spacing:2.4px; font-weight:800; color:var(--lima); }
+  .rotulo{ font-size:11px; letter-spacing:2px; color:var(--gris); font-weight:700; }
+  section{ padding:28px 0; border-bottom:1px solid rgba(255,255,255,.06); }
+  .tapa{ display:grid; gap:22px; align-items:center; }
+  @media(min-width:640px){ .tapa{ grid-template-columns:190px 1fr; } }
+  .tapa img{ width:100%; border-radius:8px; box-shadow:0 10px 30px rgba(0,0,0,.5); }
+  h1{ font-family:Georgia,"Times New Roman",serif; font-weight:400; font-size:34px; line-height:1.14;
+      margin-bottom:10px; letter-spacing:-.4px; }
+  .sub{ font-size:16px; color:#CBD8D2; margin-bottom:14px; }
+  .pack{ display:inline-block; background:var(--lima); color:#0A1520; font-weight:800;
+         font-size:13px; letter-spacing:1.6px; padding:7px 13px; border-radius:6px; margin-bottom:12px; }
+  .precio{ font-family:Georgia,serif; font-size:30px; color:var(--lima); }
+  .precio small{ font-size:14px; color:var(--gris); font-family:inherit; }
+  h2{ font-size:13px; letter-spacing:2.6px; color:var(--lima); font-weight:800;
+      text-transform:uppercase; margin-bottom:14px; }
+  .libro{ background:var(--panel); border-left:3px solid var(--oro); border-radius:8px;
+          padding:16px 18px; margin-bottom:12px; }
+  .libro h3{ font-size:17px; font-weight:700; margin-bottom:4px; }
+  .libro .datos{ font-size:13px; color:var(--gris); margin-bottom:8px; letter-spacing:.4px; }
+  .libro p{ font-size:15px; color:#CBD8D2; }
+  ul{ list-style:none; }
+  ul li{ font-size:15.5px; color:#CBD8D2; padding-left:16px; position:relative; margin-bottom:9px; }
+  ul li::before{ content:"·"; position:absolute; left:2px; color:var(--lima); font-weight:800; }
+  .caja{ background:var(--panel2); border-radius:10px; padding:16px 18px; }
+  .caja p{ font-size:15px; color:#CBD8D2; margin-bottom:7px; }
+  .caja p:last-child{ margin-bottom:0; }
+  .destacado{ background:rgba(198,242,78,.09); border:1px solid var(--linea); border-radius:10px;
+              padding:14px 16px; font-size:15.5px; }
+  .destacado b{ color:var(--lima); }
+  .cta{ display:block; text-align:center; background:var(--lima); color:#0A1520; text-decoration:none;
+        font-weight:800; font-size:18px; padding:17px 20px; border-radius:10px; margin-bottom:12px; }
+  .cta2{ display:block; text-align:center; border:1.5px solid var(--lima); color:var(--lima);
+         text-decoration:none; font-weight:700; font-size:15px; padding:12px 20px; border-radius:10px;
+         margin-bottom:12px; }
+  .cta3{ display:block; text-align:center; color:var(--gris); text-decoration:underline; font-size:14px; }
+  .nota{ font-size:13.5px; color:var(--gris); text-align:center; }
+  footer{ padding:26px 0 34px; text-align:center; }
+  footer .p1{ font-size:11px; letter-spacing:1.2px; color:var(--lima); font-weight:800; }
+  footer .p2{ font-size:11px; letter-spacing:1.2px; color:var(--gris); font-weight:700; margin-top:4px; }
+  footer .p3{ font-size:12px; color:var(--gris); margin-top:8px; }
 </style>
 </head>
 <body>
-<header class="encabezado">
-  <a href="/index.html" class="marca">TODO ESCAPE IVAN</a>
-  <nav>
-    <a href="/servicios.html">Servicios</a>
-    <a href="/proyectos.html">Proyectos</a>
-    <a href="/libro/">Libro</a>
-    <a href="/blog.html">Blog</a>
-    <a href="/sobre-mi.html">Sobre mí</a>
-    <a href="/marcas/">Marcas</a>
-      <a href="https://todoescapeivan.com/kaure/">Kaure</a>
-    <a href="/contacto.html">Contacto</a>
-  </nav>
+
+<header>
+  <div class="wrap">
+    <div class="marca">KAURE TIENDA DIGITAL</div>
+    <div class="rotulo">LOS DOS LIBROS · PACK 2X1</div>
+  </div>
 </header>
 
-<main>
-  <p class="migas"><a href="/index.html">Inicio</a> / Libro</p>
-
-  <div class="libro">
+<section>
+  <div class="wrap tapa">
     <img src="/libro/tapa.jpg" alt="Tapa del libro No empecé desde cero">
-
     <div>
+      <div class="pack">PACK 2X1 · LOS DOS POR EL PRECIO DE UNO</div>
       <h1>No empecé desde cero</h1>
-      <p class="bajada">De la calle al negocio digital: 26 años de oficio aplicados a la automatización y la inteligencia artificial.</p>
-
-      <p class="precio">Gs. 50.000 los dos <small>Hoy los dos por el precio de uno. Sueltos, Gs. 50.000 cada uno.</small></p>
-
-      <a class="cta" href="https://wa.me/595974393725?text=Hola%2C%20quiero%20los%202%20libros%20por%20Gs.%2050.000.%20%C2%BFC%C3%B3mo%20pago%3F" target="_blank" rel="noopener">Quiero los dos libros</a>
-      <a class="cta sec" href="https://wa.me/595974393725?text=Ya%20transfer%C3%AD%20Gs.%2050.000%20por%20los%202%20libros.%20Te%20mando%20el%20comprobante." target="_blank" rel="noopener">Ya transferí · enviar comprobante</a>
-
-      <div style="margin-top:20px;padding:16px 18px;border:1px solid rgba(0,255,170,.35);border-radius:12px;background:rgba(0,255,170,.05)">
-        <p style="margin:0 0 8px;font-weight:700;color:#eaf6f1">Cómo se paga</p>
-        <p style="margin:0;color:#cfe3db;line-height:1.7">
-          <b>Alias:</b> +595 983 572 028<br>
-          <b>Titular:</b> Juan Carlos Páez<br>
-          <b>Banco:</b> Familiar<br><br>
-          Mandás la foto del comprobante al WhatsApp y recibís los dos archivos en el momento:
-          <b>PDF y EPUB</b>, sin esperar a nadie.
-        </p>
-      </div>
-
-      <p style="margin-top:14px;color:#9fb4c2;font-size:.9rem">Si no te sirve, te devuelvo la plata. Sin discutir.
-      · <a href="/pagos.html" style="color:#9fb4c2">Otra forma de pago</a></p>
-
-      <div class="ficha">
-        <div><b>Formato</b>PDF y EPUB</div>
-        <div><b>Páginas</b>82</div>
-        <div><b>Idioma</b>Español</div>
-        <div><b>Edición</b>Segunda</div>
-      </div>
+      <p class="sub">De la calle al negocio digital: 26 años de oficio aplicados a la automatización
+        y la inteligencia artificial.</p>
+      <p class="precio">Gs. 50.000 <small>los dos libros</small></p>
     </div>
   </div>
+</section>
 
-  <h2>De qué se trata</h2>
-  <p>Este no es un libro de teoría. Es la historia de cómo un taller de escapes en Hernandarias se convirtió en un negocio digital que automatiza, informa y opera solo — y de las herramientas que se construyeron en el camino.</p>
-  <p>La idea central se llama <b>Arquitectura Inversa del Negocio Digital</b>: la herramienta se adapta al negocio real, y no el negocio se deforma para agradar al software.</p>
+<section>
+  <div class="wrap">
+    <h2>Qué llevás</h2>
 
-  <h2>Qué vas a encontrar</h2>
-  <ul class="lista">
-    <li><b>Parte I</b> — el diagnóstico: por qué el software te obliga a trabajar peor.</li>
-    <li><b>Parte II</b> — la solución: los módulos, la bandeja unificada, para quién es.</li>
-    <li><b>Epílogo</b> — lo que queda después de la herramienta.</li>
-  </ul>
+    <div class="libro">
+      <h3>1 · Arquitectura Inversa del Negocio Digital</h3>
+      <div class="datos">31 PÁGINAS · 1ª EDICIÓN · PDF</div>
+      <p>El punto de partida, tal como salió, sin retoques. El diagnóstico: por qué las herramientas
+        te obligan a trabajar peor, y por qué el negocio no debe arrodillarse ante el software.</p>
+    </div>
 
-  <h2>Para quién es</h2>
-  <p>Para el que tiene un negocio real y quiere dejar de improvisar con la tecnología. Para el que ya probó diez aplicaciones y ninguna le sirvió. Para el que entiende que la experiencia de 26 años no se reemplaza con un tutorial.</p>
+    <div class="libro">
+      <h3>2 · No empecé desde cero</h3>
+      <div class="datos">82 PÁGINAS · 2ª EDICIÓN · PDF Y EPUB</div>
+      <p>La solución: cómo un taller de escapes de Hernandarias se convirtió en un sistema que
+        atiende, informa y vende solo. El método completo, con los errores incluidos.</p>
+    </div>
+  </div>
+</section>
 
-  <h2>El autor</h2>
-  <p><b>Carlos Páez</b> — Hernandarias, Alto Paraná, Paraguay. 26 años de negocio real, desde el año 2000. Hoy construye y opera sistemas de automatización e inteligencia artificial que trabajan todos los días.</p>
-  <p><a href="https://www.linkedin.com/in/juan-paez-46a44821b/" target="_blank" rel="noopener">Perfil profesional en LinkedIn</a></p>
+<section>
+  <div class="wrap">
+    <h2>Qué vas a encontrar</h2>
+    <ul>
+      <li><b>Parte I — el diagnóstico:</b> por qué el software te obliga a trabajar peor.</li>
+      <li><b>Parte II — la solución:</b> los módulos, la bandeja unificada, para quién es y para quién no.</li>
+      <li><b>Epílogo — lo que queda</b> después de la herramienta.</li>
+    </ul>
+  </div>
+</section>
 
-  <h2>Qué llevás</h2>
-  <p><b>Los dos libros por Gs. 50.000:</b></p>
-  <ul class="lista">
-    <li><b>Arquitectura Inversa del Negocio Digital — 1ª edición, 31 páginas.</b> El punto de partida, tal como salió, sin retoques. El diagnóstico: por qué las herramientas te obligan a trabajar peor, y por qué el negocio no debe arrodillarse ante el software.</li>
-    <li><b>No empecé desde cero — 2ª edición, 82 páginas, PDF y EPUB.</b> La solución: de la calle al negocio digital. Cómo un taller de Hernandarias se convirtió en un sistema que atiende, informa y vende solo, con el método completo.</li>
-  </ul>
-  <p>Se entregan por WhatsApp o correo, en PDF y EPUB, apenas se confirma el pago.</p>
-  <p><a class="cta sec" href="/libro/arquitectura-inversa-1a-edicion.pdf" target="_blank" rel="noopener">Ver las primeras páginas (PDF)</a></p>
-</main>
+<section>
+  <div class="wrap">
+    <h2>Cómo se paga y cómo te llega</h2>
+    <div class="caja">
+      <p><b>Transferencia:</b> alias <b>+595 983 572 028</b> · Titular: Juan Carlos Páez · Banco Familiar.</p>
+      <p><b>O en BTC</b>, si preferís: te paso la dirección por WhatsApp.</p>
+      <p style="margin-top:12px"><b>La entrega es automática.</b> El aviso del banco llega por correo;
+        en cuanto entra el pago, los dos archivos te llegan <b>por este mismo chat</b>. No tenés que
+        mandar comprobante, foto ni captura: la verificación la hace el sistema.</p>
+    </div>
+  </div>
+</section>
 
-<footer class="pie">
-  <p>© 2026 Carlos Páez · Hernandarias, Alto Paraná, Paraguay</p>
-  <p><a href="/terminos.html">Términos</a> · <a href="/privacy.html">Privacidad</a> · <a href="/contacto.html">Contacto</a></p>
+<section>
+  <div class="wrap">
+    <div class="destacado">
+      <b>7 días de garantía.</b> Si no te sirve, te devuelvo la plata. Sin discutir.
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Para quién es</h2>
+    <p style="font-size:15.5px;color:#CBD8D2">Para el que tiene un negocio real y quiere dejar de
+      improvisar con la tecnología. Para el que ya probó diez aplicaciones y ninguna le sirvió. Para el
+      que entiende que la experiencia de 26 años no se reemplaza con un tutorial.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Quiero el pack</h2>
+    <a class="cta" href="https://wa.me/595974393725?text=Hola%2C%20quiero%20el%20pack%20de%20los%20dos%20libros">Pedir el pack por WhatsApp</a>
+    <a class="cta2" href="/pagos.html">Ver los medios de pago</a>
+    <a class="cta3" href="/libro/arquitectura-inversa-1a-edicion.pdf">Leer las primeras páginas (PDF)</a>
+    <p class="nota" style="margin-top:14px">+595 974 393 725 · entrega el mismo día</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="p1">TODOESCAPEIVAN - KAURE TIENDA DIGITAL - PARAGUAY POTENTE</div>
+    <div class="p2">CARLOS PAEZ HERNANDARIAS PARAGUAY</div>
+    <div class="p3">Atención: +595 974 393 725 · Administración: +595 983 572 028 ·
+      soporte@todoescapeivan.com</div>
+  </div>
 </footer>
+
 </body>
 </html>
