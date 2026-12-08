@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>No empecé desde cero — el pack de los dos libros · Carlos Páez</title>
-<meta name="description" content="Los dos libros de Carlos Páez en un pack 2x1 por Gs. 50.000: Arquitectura Inversa del Negocio Digital (31 páginas) y No empecé desde cero (82 páginas, PDF y EPUB). Entrega automática por WhatsApp.">
+<title>Los dos libros · pack 2x1 por Gs. 50.000 — Carlos Páez</title>
+<meta name="description" content="Arquitectura Inversa del Negocio Digital (31 páginas) y No empecé desde cero (82 páginas, PDF y EPUB). Los dos por el precio de uno: Gs. 50.000. Entrega automática por WhatsApp.">
 <style>
   :root{ --fondo:#0A1520; --panel:#0F2029; --panel2:#122A33; --lima:#C6F24E; --oro:#D9B24C;
          --texto:#E8EFEA; --gris:#9FB3AA; --linea:rgba(198,242,78,.22); }
@@ -17,28 +17,30 @@
   header .wrap{ display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
   .marca{ font-size:13px; letter-spacing:2.4px; font-weight:800; color:var(--lima); }
   .rotulo{ font-size:11px; letter-spacing:2px; color:var(--gris); font-weight:700; }
-  section{ padding:28px 0; border-bottom:1px solid rgba(255,255,255,.06); }
-  .tapa{ display:grid; gap:22px; align-items:center; }
-  @media(min-width:640px){ .tapa{ grid-template-columns:190px 1fr; } }
-  .tapa img{ width:100%; max-width:230px; margin:0 auto; display:block; border-radius:8px;
-             box-shadow:0 10px 30px rgba(0,0,0,.5); }
-  h1{ font-family:Georgia,"Times New Roman",serif; font-weight:400; font-size:34px; line-height:1.14;
-      margin-bottom:10px; letter-spacing:-.4px; }
-  .sub{ font-size:16px; color:#CBD8D2; margin-bottom:14px; }
-  .pack{ display:inline-block; background:var(--lima); color:#0A1520; font-weight:800;
-         font-size:13px; letter-spacing:1.6px; padding:7px 13px; border-radius:6px; margin-bottom:12px; }
-  .precio{ font-family:Georgia,serif; font-size:30px; color:var(--lima); }
-  .precio small{ font-size:14px; color:var(--gris); font-family:inherit; }
+  section{ padding:26px 0; border-bottom:1px solid rgba(255,255,255,.06); }
+  h1{ font-family:Georgia,"Times New Roman",serif; font-weight:400; font-size:32px; line-height:1.16;
+      margin-bottom:8px; letter-spacing:-.4px; text-align:center; }
+  .sub{ font-size:15.5px; color:#CBD8D2; margin-bottom:18px; text-align:center; }
+  .tapas{ display:grid; grid-template-columns:1fr 1fr; gap:14px; align-items:end; margin-bottom:20px; }
+  .tapas figure{ margin:0; }
+  .tapas img{ width:100%; border-radius:6px; display:block; box-shadow:0 12px 28px rgba(0,0,0,.55); }
+  .tapas figcaption{ font-size:11px; letter-spacing:.6px; color:var(--gris); text-align:center; margin-top:8px; line-height:1.35; }
+  .tapas figcaption b{ display:block; color:var(--texto); font-size:12px; letter-spacing:0; }
+  .pack{ display:block; width:fit-content; margin:0 auto 10px; background:var(--lima); color:#0A1520;
+         font-weight:800; font-size:12.5px; letter-spacing:1.5px; padding:7px 13px; border-radius:6px; }
+  .precio{ text-align:center; font-family:Georgia,serif; font-size:30px; color:var(--lima); }
+  .precio small{ font-size:13.5px; color:var(--gris); font-family:inherit; }
   h2{ font-size:13px; letter-spacing:2.6px; color:var(--lima); font-weight:800;
-      text-transform:uppercase; margin-bottom:14px; }
+      text-transform:uppercase; margin-bottom:16px; }
   .libro{ background:var(--panel); border-left:3px solid var(--oro); border-radius:8px;
-          padding:16px 18px; margin-bottom:12px; }
-  .libro h3{ font-size:17px; font-weight:700; margin-bottom:4px; }
-  .libro .datos{ font-size:13px; color:var(--gris); margin-bottom:8px; letter-spacing:.4px; }
-  .libro p{ font-size:15px; color:#CBD8D2; }
-  ul{ list-style:none; }
-  ul li{ font-size:15.5px; color:#CBD8D2; padding-left:16px; position:relative; margin-bottom:9px; }
-  ul li::before{ content:"·"; position:absolute; left:2px; color:var(--lima); font-weight:800; }
+          padding:16px 18px; margin-bottom:14px; display:grid; grid-template-columns:74px 1fr; gap:14px; }
+  .libro img{ width:74px; border-radius:4px; box-shadow:0 6px 16px rgba(0,0,0,.5); }
+  .libro h3{ font-size:16.5px; font-weight:700; margin-bottom:3px; line-height:1.25; }
+  .libro .datos{ font-size:11.5px; color:var(--gris); margin-bottom:9px; letter-spacing:.7px; }
+  .libro p{ font-size:14.5px; color:#CBD8D2; margin-bottom:9px; }
+  .libro ul{ list-style:none; }
+  .libro ul li{ font-size:14px; color:#CBD8D2; padding-left:14px; position:relative; margin-bottom:5px; }
+  .libro ul li::before{ content:"·"; position:absolute; left:2px; color:var(--lima); font-weight:800; }
   .caja{ background:var(--panel2); border-radius:10px; padding:16px 18px; }
   .caja p{ font-size:15px; color:#CBD8D2; margin-bottom:7px; }
   .caja p:last-child{ margin-bottom:0; }
@@ -68,46 +70,65 @@
 </header>
 
 <section>
-  <div class="wrap tapa">
-    <img src="/libro/tapa.jpg" alt="Tapa del libro No empecé desde cero">
-    <div>
-      <div class="pack">PACK 2X1 · LOS DOS POR EL PRECIO DE UNO</div>
-      <h1>No empecé desde cero</h1>
-      <p class="sub">De la calle al negocio digital: 26 años de oficio aplicados a la automatización
-        y la inteligencia artificial.</p>
-      <p class="precio">Gs. 50.000 <small>los dos libros</small></p>
+  <div class="wrap">
+    <div class="pack">PACK 2X1 · LOS DOS POR EL PRECIO DE UNO</div>
+    <h1>Dos libros, un solo método</h1>
+    <p class="sub">El diagnóstico y la solución: cómo un negocio real de 26 años se convirtió en un
+      sistema que atiende, informa y vende solo.</p>
+
+    <div class="tapas">
+      <figure>
+        <img src="/libro/tapa-arquitectura.jpg" alt="Tapa de Arquitectura Inversa del Negocio Digital">
+        <figcaption><b>Arquitectura Inversa</b>El manifiesto · 31 páginas</figcaption>
+      </figure>
+      <figure>
+        <img src="/libro/tapa.jpg" alt="Tapa de No empecé desde cero">
+        <figcaption><b>No empecé desde cero</b>El método · 82 páginas</figcaption>
+      </figure>
     </div>
+
+    <p class="precio">Gs. 50.000 <small>los dos</small></p>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2>Qué llevás</h2>
+    <h2>De qué trata cada uno</h2>
 
     <div class="libro">
-      <h3>1 · Arquitectura Inversa del Negocio Digital</h3>
-      <div class="datos">31 PÁGINAS · 1ª EDICIÓN · PDF</div>
-      <p>El punto de partida, tal como salió, sin retoques. El diagnóstico: por qué las herramientas
-        te obligan a trabajar peor, y por qué el negocio no debe arrodillarse ante el software.</p>
+      <img src="/libro/tapa-arquitectura.jpg" alt="Tapa Arquitectura Inversa">
+      <div>
+        <h3>1 · Arquitectura Inversa del Negocio Digital</h3>
+        <div class="datos">31 PÁGINAS · 1ª EDICIÓN · PDF</div>
+        <p>El diagnóstico, escrito como manifiesto: por qué el software moderno te obliga a trabajar
+          peor, y por qué el negocio no debe arrodillarse ante la herramienta.</p>
+        <ul>
+          <li>El choque entre el negocio real y el software moderno.</li>
+          <li>Cómo detectar humo funcional antes de pagar una licencia.</li>
+          <li>Por qué el cliente real no entra ordenado.</li>
+          <li>El error de diseñar para el software.</li>
+          <li>La arquitectura inversa: la herramienta se adapta al negocio.</li>
+          <li>Datos imperfectos, decisiones reales · automatización útil vs decorativa.</li>
+        </ul>
+      </div>
     </div>
 
     <div class="libro">
-      <h3>2 · No empecé desde cero</h3>
-      <div class="datos">82 PÁGINAS · 2ª EDICIÓN · PDF Y EPUB</div>
-      <p>La solución: cómo un taller de escapes de Hernandarias se convirtió en un sistema que
-        atiende, informa y vende solo. El método completo, con los errores incluidos.</p>
+      <img src="/libro/tapa.jpg" alt="Tapa No empecé desde cero">
+      <div>
+        <h3>2 · No empecé desde cero</h3>
+        <div class="datos">82 PÁGINAS · 2ª EDICIÓN · PDF Y EPUB</div>
+        <p>La solución aplicada: cómo ese mismo taller de escapes se volvió un sistema que atiende
+          consultas, cotiza y deja el pedido escrito, sin depender de que alguien esté mirando el
+          teléfono.</p>
+        <ul>
+          <li>De la calle al negocio digital: la historia real, con los errores.</li>
+          <li>Los módulos y la bandeja unificada, explicados paso a paso.</li>
+          <li>Para quién es y para quién no.</li>
+          <li>Qué queda después de la herramienta.</li>
+        </ul>
+      </div>
     </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>Qué vas a encontrar</h2>
-    <ul>
-      <li><b>Parte I — el diagnóstico:</b> por qué el software te obliga a trabajar peor.</li>
-      <li><b>Parte II — la solución:</b> los módulos, la bandeja unificada, para quién es y para quién no.</li>
-      <li><b>Epílogo — lo que queda</b> después de la herramienta.</li>
-    </ul>
   </div>
 </section>
 
