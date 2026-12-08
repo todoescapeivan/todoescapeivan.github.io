@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Secretaria con IA — Kaure Tienda Digital</title>
-<meta name="description" content="La secretaria que no duerme: atiende tu WhatsApp 24 horas, contesta, cotiza con tu lista y te avisa. Tres versiones según tu rubro. Instalación sin cargo este mes y 7 días de prueba.">
+<title>Secretaría con IA — Kaure Tienda Digital</title>
+<meta name="description" content="La secretaria que no duerme: atiende tu WhatsApp 24 horas, contesta por texto y por voz, cotiza con tu lista y deja el pedido escrito. Tres versiones según tu rubro, agentes a medida, páginas web, libros y auditoría. Instalación sin cargo este mes y 7 días de prueba.">
+<link rel="canonical" href="https://todoescapeivan.com/kaure/">
 <style>
-  :root{ --verde:#082A22; --lima:#C6F24E; }
+  :root{ --verde:#082A22; --lima:#C6F24E; --oro:#D9B24C; }
   *{ box-sizing:border-box; margin:0; padding:0; }
   body{ background:var(--verde); color:#fff; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; line-height:1.55; }
   .wrap{ max-width:760px; margin:0 auto; padding:26px 20px 70px; }
@@ -16,14 +17,23 @@
   .sub{ font-size:clamp(17px,4.2vw,21px); color:rgba(255,255,255,.9); }
   h2{ font-size:13px; letter-spacing:2.5px; text-transform:uppercase; color:var(--lima); margin:46px 0 16px; }
   p{ margin-bottom:14px; color:rgba(255,255,255,.88); }
-  .card{ border:1px solid rgba(255,255,255,.16); border-radius:14px; padding:18px 20px; margin-bottom:12px; }
+  .sellos{ display:flex; gap:8px; flex-wrap:wrap; margin:18px 0 4px; }
+  .sello{ border:1px solid var(--lima); color:var(--lima); font-size:11px; font-weight:800;
+          letter-spacing:1.2px; padding:6px 10px; border-radius:20px; text-transform:uppercase; }
+  .foto{ width:100%; border-radius:14px; display:block; margin:22px 0 8px;
+         box-shadow:0 16px 40px rgba(0,0,0,.5); }
+  .pie-foto{ font-size:12px; color:rgba(255,255,255,.55); text-align:center; letter-spacing:.4px; }
+  .card{ border:1px solid rgba(255,255,255,.16); border-radius:14px; padding:18px 20px; margin-bottom:12px;
+         display:block; text-decoration:none; color:inherit; }
   .card.dest{ border-color:var(--lima); background:rgba(198,242,78,.08); }
   .card .top{ display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap; }
   .card strong{ font-size:18px; }
   .card .precio{ color:var(--lima); font-weight:800; font-size:20px; white-space:nowrap; }
   .card small{ display:block; margin-top:6px; color:rgba(255,255,255,.7); font-size:14px; }
+  .card .ver{ display:block; margin-top:9px; font-size:12px; font-weight:800; letter-spacing:1px;
+              color:var(--oro); text-transform:uppercase; }
   ul{ list-style:none; margin:0 0 18px; }
-  li{ display:flex; gap:11px; margin-bottom:10px; font-size:16px; }
+  li{ display:flex; gap:11px; margin-bottom:10px; font-size:16px; color:rgba(255,255,255,.88); }
   li::before{ content:""; width:9px; height:9px; border-radius:50%; background:var(--lima); margin-top:9px; flex:0 0 9px; }
   .no li::before{ background:#E0E0E0; opacity:.5; }
   .cta{ display:block; text-align:center; background:var(--lima); color:#082A22; font-weight:800;
@@ -34,9 +44,11 @@
   .comparativa div{ flex:1 1 200px; border:1px solid rgba(255,255,255,.14); border-radius:12px; padding:16px; }
   .comparativa b{ color:var(--lima); font-size:24px; display:block; }
   .comparativa span{ font-size:14px; color:rgba(255,255,255,.72); }
-  footer{ margin-top:50px; padding-top:18px; border-top:1px solid rgba(255,255,255,.14);
-    font-size:12px; letter-spacing:2px; color:rgba(255,255,255,.5); text-transform:lowercase; text-align:center; }
-  footer a{ color:rgba(255,255,255,.75); }
+  footer{ margin-top:50px; padding-top:20px; border-top:1px solid rgba(255,255,255,.14); text-align:center; }
+  footer .p1{ font-size:11px; letter-spacing:1.4px; color:var(--lima); font-weight:800; }
+  footer .p2{ font-size:11px; letter-spacing:1.4px; color:rgba(255,255,255,.6); font-weight:700; margin-top:5px; }
+  footer .p3{ font-size:12px; color:rgba(255,255,255,.55); margin-top:9px; }
+  footer a{ color:var(--lima); }
 </style>
 </head>
 <body>
@@ -44,11 +56,20 @@
   <div class="marca">Kaure Tienda Digital · Todo Escape Iván</div>
 
   <h1>Tu secretaria <em>no duerme</em>.</h1>
-  <p class="sub">Un asistente con nombre y voz propia que atiende el negocio las 24 horas: contesta,
-  cotiza con tu lista y te avisa cuando algo necesita tu decisión.</p>
+  <p class="sub">Un asistente con nombre y voz propia que atiende el negocio las 24 horas: contesta por
+  WhatsApp, cotiza con tu lista y te avisa cuando algo necesita tu decisión.</p>
+
+  <div class="sellos">
+    <div class="sello">Con voz</div>
+    <div class="sello">Por WhatsApp</div>
+    <div class="sello">7 días gratis</div>
+  </div>
+
+  <img class="foto" src="/kaure/secretaria.jpg" alt="Secretaría con IA — atiende y cotiza sola">
+  <p class="pie-foto">Agente de IA · no es una persona</p>
 
   <a class="cta" href="https://wa.me/595974393725?text=Quiero%20ver%20la%20secretaria%20funcionando">Verlo funcionando por WhatsApp</a>
-  <p class="nota">Instalación sin cargo este mes · 7 días de prueba</p>
+  <p class="nota">Instalación sin cargo este mes · 7 días de prueba · primer mes de ajustes incluido</p>
 
   <h2>Qué es</h2>
   <p>No es un menú de respuestas: es alguien que atiende. Se le habla por audio o por texto y contesta
@@ -113,10 +134,35 @@
   <p><b>Total: una tarde de trabajo.</b> Del lado del cliente, una hora de conversación.</p>
 
   <h2>Los otros servicios</h2>
-  <div class="card"><div class="top"><strong>Auditoría del sistema y del agente</strong><span class="precio">Gs. 590.000</span></div>
-  <small>90 minutos, seis preguntas, semáforo rojo/amarillo/verde en una página. Completa: Gs. 2.400.000 con pruebas reales y retest a 30 días. Si no hay nada que valga la pena arreglar, no se cobra.</small></div>
-  <div class="card"><div class="top"><strong>Libros</strong><span class="precio">Gs. 50.000</span></div>
-  <small>Pack 2x1: <i>Arquitectura Inversa del Negocio Digital</i> (31 págs) y <i>No empecé desde cero</i> (82 págs, PDF y EPUB). Los dos al precio de uno.</small></div>
+
+  <a class="card" href="/web/">
+    <div class="top"><strong>Páginas web</strong><span class="precio">desde Gs. 1.200.000</span></div>
+    <small>Presentación Gs. 1.200.000 · Tienda con catálogo Gs. 2.800.000 · Tienda completa desde
+    Gs. 4.500.000. El pedido cae en tu WhatsApp. Plazo de 7 a 10 días hábiles.</small>
+    <span class="ver">Ver páginas web →</span>
+  </a>
+
+  <a class="card" href="/libro/">
+    <div class="top"><strong>Libros · pack 2x1</strong><span class="precio">Gs. 50.000</span></div>
+    <small><i>Arquitectura Inversa del Negocio Digital</i> (31 págs) y <i>No empecé desde cero</i>
+    (82 págs, PDF y EPUB). Los dos al precio de uno, entrega automática.</small>
+    <span class="ver">Ver los libros →</span>
+  </a>
+
+  <a class="card" href="/auditoria/">
+    <div class="top"><strong>Auditoría del sistema y del agente</strong><span class="precio">desde Gs. 590.000</span></div>
+    <small>Chequeo PYME Gs. 590.000 · Auditoría completa Gs. 2.400.000 · Seguimiento Gs. 390.000 por mes.
+    Accesos, datos, respaldos, el agente, cuentas y permisos. Si no hay nada que valga la pena
+    arreglar, no se cobra.</small>
+    <span class="ver">Ver auditoría →</span>
+  </a>
+
+  <a class="card" href="/productos/">
+    <div class="top"><strong>Todos los productos y precios</strong><span class="precio">lista completa</span></div>
+    <small>Secretaría, páginas web, libros, auditoría, agentes y registro de talentos, en una sola
+    página. Incluye el PDF de la estructura completa.</small>
+    <span class="ver">Ver el catálogo →</span>
+  </a>
 
   <h2>Preguntas que siempre aparecen</h2>
   <p><b>¿Y si se corta la luz del local?</b> El asistente no vive en el local: el teléfono tiene que estar
@@ -130,11 +176,16 @@
 
   <h2>Hablar con nosotros</h2>
   <p>Escribinos y te mostramos la secretaria contestando de verdad, con precios y todo.</p>
-  <a class="cta" href="https://wa.me/595974393725?text=Quiero%20la%20secretaria%20con%20IA%20para%20mi%20negocio">WhatsApp oficial · +595 974 393 725</a>
-  <a class="cta dos" href="https://wa.me/595974393725?text=Quiero%20la%20secretaria%20con%20IA%20para%20mi%20negocio">WhatsApp vinculado · +595 974 393 725</a>
-  <p class="nota">Pagos y entrega: <b>+595 983 572 028</b> · <a href="/pagos.html" style="color:#C6F24E">formas de pago</a></p>
+  <a class="cta" href="https://wa.me/595974393725?text=Quiero%20la%20secretaria%20con%20IA%20para%20mi%20negocio">WhatsApp · +595 974 393 725</a>
+  <a class="cta dos" href="/pagos.html">Formas de pago</a>
+  <p class="nota">Pagos y entrega: <b>+595 983 572 028</b></p>
 
-  <footer>todoescapeivan · kaure tienda digital · paraguay potente</footer>
+  <footer>
+    <div class="p1">TODOESCAPEIVAN - KAURE TIENDA DIGITAL - PARAGUAY POTENTE</div>
+    <div class="p2">CARLOS PAEZ HERNANDARIAS PARAGUAY</div>
+    <div class="p3">Atención: +595 974 393 725 · Administración: +595 983 572 028 ·
+      soporte@todoescapeivan.com</div>
+  </footer>
 </div>
 </body>
 </html>
