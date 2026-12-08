@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página web para vender — Kaure Tienda Digital</title>
+<meta name="description" content="Página de presentación, tienda con catálogo o tienda con cobro automático. Precios de lista, plazo de 7 a 10 días hábiles e instalación sin cargo el primer mes. Todo Escape Iván · Hernandarias, Paraguay.">
+<style>
+  :root{ --fondo:#0A1520; --panel:#0F2029; --panel2:#122A33; --lima:#C6F24E;
+         --oro:#D9B24C; --texto:#E8EFEA; --gris:#9FB3AA; --linea:rgba(198,242,78,.22); }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{ background:var(--fondo); color:var(--texto);
+        font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+        line-height:1.55; -webkit-font-smoothing:antialiased; }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 20px; }
+  header{ background:var(--panel); border-bottom:1px solid var(--linea); padding:16px 0; }
+  header .wrap{ display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  .marca{ font-size:13px; letter-spacing:2.4px; font-weight:800; color:var(--lima); }
+  .rotulo{ font-size:11px; letter-spacing:2px; color:var(--gris); font-weight:700; }
+  section{ padding:30px 0; border-bottom:1px solid rgba(255,255,255,.06); }
+  h1{ font-family:Georgia,"Times New Roman",serif; font-weight:400; font-size:38px;
+      line-height:1.12; margin-bottom:14px; letter-spacing:-.5px; }
+  h1 b{ color:var(--lima); font-weight:400; }
+  .bajada{ font-size:17px; color:#CBD8D2; border-left:3px solid var(--oro); padding-left:14px; }
+  h2{ font-size:13px; letter-spacing:2.6px; color:var(--lima); font-weight:800;
+      text-transform:uppercase; margin-bottom:16px; }
+  .planes{ display:grid; gap:14px; }
+  .plan{ background:var(--panel); border:1px solid rgba(255,255,255,.08);
+         border-left:3px solid var(--lima); border-radius:10px; padding:18px 18px; }
+  .plan .nom{ font-size:13px; letter-spacing:1.6px; color:var(--gris); font-weight:800; }
+  .plan .pre{ font-family:Georgia,serif; font-size:26px; color:var(--lima); margin:6px 0 4px; }
+  .plan .pre small{ font-size:14px; color:var(--gris); }
+  .plan p{ font-size:15px; color:#CBD8D2; }
+  ol{ list-style:none; counter-reset:p; }
+  ol li{ counter-increment:p; position:relative; padding-left:34px; margin-bottom:12px; font-size:15.5px; }
+  ol li::before{ content:counter(p); position:absolute; left:0; top:1px; width:23px; height:23px;
+    border-radius:50%; background:var(--lima); color:#0A1520; font-weight:800; font-size:13px;
+    display:flex; align-items:center; justify-content:center; }
+  .dos{ display:grid; gap:24px; }
+  @media(min-width:680px){ .dos{ grid-template-columns:1fr 1fr; } .planes{ grid-template-columns:1fr; } }
+  .caja{ background:var(--panel2); border-radius:10px; padding:16px 18px; }
+  .caja p{ font-size:15px; color:#CBD8D2; margin-bottom:8px; }
+  .caja p:last-child{ margin-bottom:0; }
+  .no{ border-left:3px solid #B3453A; }
+  .no h3{ font-size:13px; letter-spacing:1.8px; color:#E4A79C; margin-bottom:10px; }
+  .no ul{ list-style:none; }
+  .no li{ font-size:14.5px; color:#CBD8D2; padding-left:14px; position:relative; margin-bottom:7px; }
+  .no li::before{ content:"·"; position:absolute; left:2px; color:#B3453A; font-weight:800; }
+  .cta{ display:block; text-align:center; background:var(--lima); color:#0A1520;
+        text-decoration:none; font-weight:800; font-size:18px; padding:17px 20px;
+        border-radius:10px; margin:6px 0 14px; }
+  .cta:active{ opacity:.85; }
+  .cta2{ display:inline-block; text-align:center; border:1.5px solid var(--lima); color:var(--lima);
+         text-decoration:none; font-weight:700; font-size:15px; padding:12px 20px; border-radius:10px; }
+  .nota{ font-size:13.5px; color:var(--gris); text-align:center; }
+  .destacado{ background:rgba(198,242,78,.09); border:1px solid var(--linea); border-radius:10px;
+              padding:14px 16px; font-size:15.5px; }
+  .destacado b{ color:var(--lima); }
+  footer{ padding:26px 0 34px; text-align:center; }
+  footer .p1{ font-size:11px; letter-spacing:1.2px; color:var(--lima); font-weight:800; }
+  footer .p2{ font-size:11px; letter-spacing:1.2px; color:var(--gris); font-weight:700; margin-top:4px; }
+  footer .p3{ font-size:12px; color:var(--gris); margin-top:8px; }
+  footer a{ color:var(--gris); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="marca">KAURE TIENDA DIGITAL</div>
+    <div class="rotulo">PÁGINA WEB PARA VENDER</div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h1>Tu negocio en internet, <b>con el pedido cayendo en tu WhatsApp.</b></h1>
+    <p class="bajada">El cliente que te busca a las 22:30 no te encuentra y le compra al que sí le
+      contestó. Una página web arregla la mitad de eso: muestra lo que vendés, dice tus precios y deja
+      el pedido escrito. La otra mitad la arregla el agente, que contesta solo.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Elegí cómo querés empezar</h2>
+    <div class="planes">
+
+      <div class="plan">
+        <div class="nom">1 · PRESENTACIÓN</div>
+        <div class="pre">Gs. 1.200.000</div>
+        <p>Una sola página: qué hacés, tus precios, formas de contacto y un botón directo a tu
+          WhatsApp. Es lo mínimo que un cliente busca antes de llamarte.</p>
+      </div>
+
+      <div class="plan">
+        <div class="nom">2 · TIENDA CON CATÁLOGO</div>
+        <div class="pre">Gs. 2.800.000</div>
+        <p>Tus productos con fotos y precios, los pedidos entran por WhatsApp y tenés un panel para
+          cargar lo que quieras, cuando quieras, sin llamarme.</p>
+      </div>
+
+      <div class="plan">
+        <div class="nom">3 · TIENDA COMPLETA</div>
+        <div class="pre">desde Gs. 4.500.000</div>
+        <p>Todo lo anterior, más cobro automático: el cliente paga, el sistema verifica y
+          <b>entrega solo si el producto es digital</b> (libros, cursos, códigos). Lo físico se
+          despacha a mano.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="destacado">
+      <b>Instalación sin cargo el primer mes.</b> Después, si querés que vigile, respalde y actualice
+      el sitio, son Gs. 250.000 por mes. Si no, no pagás nada más.
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Cómo se trabaja · 7 a 10 días hábiles</h2>
+    <ol>
+      <li><b>Relevamiento, 45 minutos.</b> Qué vendés, a quién y cómo cobrás hoy.</li>
+      <li><b>Estructura y textos.</b> Los escribo yo, vos aprobás. Sin esto, la web es un folleto lindo
+        que no vende.</li>
+      <li><b>Diseño y armado.</b> 3 a 5 días hábiles.</li>
+      <li><b>Carga de productos y fotos.</b> Con lo que tengas. Si no hay fotos, se cotiza aparte.</li>
+      <li><b>Pruebas.</b> En el celular, en la computadora y en el pago.</li>
+      <li><b>Publicación y entrega.</b> Dominio, certificado y una reunión de 20 minutos donde te
+        muestro cómo cargar un producto.</li>
+      <li><b>7 días de ajustes sin cargo.</b></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap dos">
+    <div class="caja">
+      <h2>Cómo se paga</h2>
+      <p><b>50 %</b> al aprobar el diseño y <b>50 %</b> al publicar. Transferencia o BTC.</p>
+      <p><b>Hosting y dominio a tu nombre:</b> los pagás vos al proveedor, entre USD 5 y 10 por mes.
+        El día que quieras, te llevás tu web y tu dominio.</p>
+      <p><b>Si el diseño no te gusta</b>, no se publica y no pagás la segunda mitad.</p>
+    </div>
+
+    <div class="caja no">
+      <h3>LO QUE NO INCLUYE</h3>
+      <ul>
+        <li>Contenido: textos, fotos y logo. Si no los tenés, se cotizan.</li>
+        <li>Publicidad: la web no trae clientes sola. Eso es otro trabajo.</li>
+        <li>Correo corporativo, hosting y dominio: los pagás vos, a tu nombre.</li>
+        <li>Cambios después de los 7 días: se cobran por hora o entran en el mantenimiento.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Qué necesito de vos para arrancar</h2>
+    <div class="caja">
+      <p><b>1.</b> Cómo se llama tu negocio y a qué te dedicás.</p>
+      <p><b>2.</b> Qué vendés y a qué precio (foto del cuaderno, lista o PDF, sirve igual).</p>
+      <p><b>3.</b> Fotos de tus productos o de tu local. Si no tenés, se cotiza aparte.</p>
+      <p><b>4.</b> Cómo cobrás hoy: transferencia, efectivo, tarjeta.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Hablemos</h2>
+    <a class="cta" href="https://wa.me/595974393725?text=Hola%2C%20quiero%20una%20p%C3%A1gina%20web%20para%20mi%20negocio">Escribinos por WhatsApp</a>
+    <p class="nota" style="margin-bottom:16px">+595 974 393 725 · atendemos de 7 a 19, y el agente
+      contesta lo que quede pendiente.</p>
+    <div style="text-align:center">
+      <a class="cta2" href="/web/pagina-web-para-vender.pdf">Descargar la hoja con los precios</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="p1">TODOESCAPEIVAN - KAURE TIENDA DIGITAL - PARAGUAY POTENTE</div>
+    <div class="p2">CARLOS PAEZ HERNANDARIAS PARAGUAY</div>
+    <div class="p3">Atención: +595 974 393 725 · Administración: +595 983 572 028 ·
+      soporte@todoescapeivan.com</div>
+  </div>
+</footer>
+
+</body>
+</html>
