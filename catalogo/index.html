@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Depósito de productos — Kaure Tienda Digital · Todo Escape Iván</title>
+<meta name="description" content="Todos los productos de Kaure Tienda Digital y Todo Escape Iván, uno por uno y con precio: secretaría con IA, agentes a medida, páginas web, libros, auditoría y talentos. Qué hace y qué no hace cada uno.">
+<style>
+  :root{ --fondo:#0A1520; --panel:#0F2029; --panel2:#122A33; --lima:#C6F24E; --oro:#D9B24C;
+         --texto:#E8EFEA; --gris:#9FB3AA; --linea:rgba(198,242,78,.22);
+         --si:#7FD1A0; --no:#E08C7A; }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ scroll-behavior:smooth; }
+  body{ background:var(--fondo); color:var(--texto);
+        font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+        line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:var(--lima); text-decoration:none; }
+  .wrap{ max-width:880px; margin:0 auto; padding:0 20px; }
+
+  header{ background:var(--panel); border-bottom:1px solid var(--linea); padding:16px 0;
+          position:sticky; top:0; z-index:20; backdrop-filter:blur(8px); }
+  header .wrap{ display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  .marca{ font-size:13px; letter-spacing:2.4px; font-weight:800; color:var(--lima); }
+  .rotulo{ font-size:11px; letter-spacing:2px; color:var(--gris); font-weight:700; }
+
+  .portada{ padding:44px 0 26px; }
+  .portada .kick{ font-size:12px; letter-spacing:3px; color:var(--oro); font-weight:800; margin-bottom:12px; }
+  h1{ font-family:Georgia,"Times New Roman",serif; font-weight:400; font-size:clamp(34px,7vw,52px);
+      line-height:1.08; letter-spacing:-1px; margin-bottom:14px; }
+  h1 b{ color:var(--lima); font-weight:400; }
+  .bajada{ font-size:17px; color:#CBD8D2; border-left:3px solid var(--oro); padding-left:16px; }
+  .aviso{ margin-top:18px; font-size:14.5px; color:var(--gris); background:var(--panel);
+          border-radius:10px; padding:12px 15px; }
+
+  nav.indice{ padding:22px 0 8px; }
+  nav.indice .t{ font-size:11px; letter-spacing:2.4px; color:var(--gris); font-weight:800; margin-bottom:10px; }
+  nav.indice a{ display:block; background:var(--panel); border-left:2px solid var(--linea);
+                border-radius:8px; padding:11px 14px; margin-bottom:7px; color:var(--texto);
+                font-size:15px; font-weight:600; }
+  nav.indice a span{ color:var(--oro); font-weight:800; margin-right:8px; }
+  nav.indice a em{ display:block; font-style:normal; font-size:12.5px; color:var(--gris); font-weight:400; margin-top:2px; }
+
+  section.prod{ padding:34px 0 26px; border-top:1px solid rgba(255,255,255,.08); }
+  .prod .num{ font-size:12px; letter-spacing:3px; color:var(--oro); font-weight:800; }
+  .prod h2{ font-family:Georgia,serif; font-weight:400; font-size:clamp(26px,5.5vw,34px);
+            line-height:1.15; margin:6px 0 10px; letter-spacing:-.5px; }
+  .prod .que{ font-size:16.5px; color:#CBD8D2; margin-bottom:16px; }
+
+  .precios{ display:grid; gap:10px; margin:16px 0 18px; }
+  .plan{ background:var(--panel); border-radius:10px; padding:13px 16px;
+         display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap;
+         border-left:3px solid var(--oro); }
+  .plan .nom{ font-size:15.5px; font-weight:700; }
+  .plan .nom small{ display:block; font-weight:400; font-size:13px; color:var(--gris); margin-top:3px; }
+  .plan .pre{ font-family:Georgia,serif; font-size:20px; color:var(--lima); white-space:nowrap; }
+
+  .dos{ display:grid; gap:12px; }
+  @media(min-width:700px){ .dos{ grid-template-columns:1fr 1fr; } }
+  .caja{ border-radius:10px; padding:14px 16px; background:var(--panel); }
+  .caja h4{ font-size:11.5px; letter-spacing:2.2px; font-weight:800; margin-bottom:9px; }
+  .caja.si{ border-top:3px solid var(--si); } .caja.si h4{ color:var(--si); }
+  .caja.no{ border-top:3px solid var(--no); } .caja.no h4{ color:var(--no); }
+  .caja ul{ list-style:none; }
+  .caja li{ font-size:14.5px; color:#CBD8D2; padding-left:15px; position:relative; margin-bottom:6px; }
+  .caja li::before{ content:"·"; position:absolute; left:2px; font-weight:800; }
+  .caja.si li::before{ color:var(--si); } .caja.no li::before{ color:var(--no); }
+
+  .ficha{ margin:14px 0; display:flex; gap:10px; flex-wrap:wrap; }
+  .dato{ background:var(--panel2); border-radius:8px; padding:9px 13px; font-size:13.5px; color:#CBD8D2; }
+  .dato b{ color:var(--texto); }
+
+  .btn{ display:block; text-align:center; background:var(--lima); color:#0A1520; font-weight:800;
+        font-size:16px; padding:14px 18px; border-radius:10px; margin-top:16px; }
+  .btn.sec{ background:transparent; color:var(--lima); border:1.5px solid var(--lima); font-size:14.5px; }
+
+  .cierre{ padding:36px 0; border-top:1px solid rgba(255,255,255,.08); }
+  .cierre h2{ font-family:Georgia,serif; font-weight:400; font-size:30px; margin-bottom:12px; }
+  .pago{ background:var(--panel2); border-radius:10px; padding:15px 17px; font-size:15px; color:#CBD8D2; }
+  .pago p{ margin-bottom:8px; } .pago p:last-child{ margin-bottom:0; }
+
+  footer{ padding:26px 0 40px; text-align:center; border-top:1px solid rgba(255,255,255,.08); }
+  footer .p1{ font-size:11px; letter-spacing:1.2px; color:var(--lima); font-weight:800; }
+  footer .p2{ font-size:11px; letter-spacing:1.2px; color:var(--gris); font-weight:700; margin-top:4px; }
+  footer .p3{ font-size:12px; color:var(--gris); margin-top:8px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="marca">KAURE TIENDA DIGITAL · TODO ESCAPE IVÁN</div>
+    <div class="rotulo">DEPÓSITO DE PRODUCTOS</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="portada">
+    <div class="kick">TODO LO QUE HACEMOS, UNO POR UNO</div>
+    <h1>El depósito está <b>abierto.</b></h1>
+    <p class="bajada">Cada producto con su precio, qué hace, qué no hace, cuánto tarda y cómo se paga.
+      Sin letra chica. Si algo no está acá, se pregunta.</p>
+    <p class="aviso">Los precios están en guaraníes. Cuando dice «/mes», es un abono mensual.
+      La instalación sin cargo y los 7 días de prueba se aplican solo a los productos que lo indican.</p>
+  </div>
+
+  <nav class="indice">
+    <div class="t">ÍNDICE</div>
+    <a href="#secretaria"><span>1</span>Secretaría con IA<em>Tres versiones por rubro · atiende 24 horas</em></a>
+    <a href="#agentes"><span>1B</span>Agentes a medida<em>Esencial, Pro y a medida · trabajan dentro de tu sistema</em></a>
+    <a href="#web"><span>2</span>Páginas web<em>Presentación, tienda con catálogo y tienda completa</em></a>
+    <a href="#libros"><span>3</span>Libros · pack 2x1<em>Los dos libros al precio de uno</em></a>
+    <a href="#auditoria"><span>4</span>Auditoría<em>Chequeo PYME, completa y seguimiento</em></a>
+    <a href="#talentos"><span>5</span>Registro de talentos<em>Sin costo · no prometemos empleo</em></a>
+    <a href="#consultas"><span>6</span>Consultas<em>Preguntas sobre tecnología, sin cargo</em></a>
+  </nav>
+
+  <!-- 1 · SECRETARÍA -->
+  <section class="prod" id="secretaria">
+    <div class="num">PRODUCTO Nº 1</div>
+    <h2>Secretaría con IA</h2>
+    <p class="que">Un asistente que atiende el canal del negocio las 24 horas, <b>por WhatsApp o por
+      Telegram — el que elijas</b>. Contesta por texto y <b>también de voz a voz</b>: el cliente le manda
+      un audio y la secretaría le responde hablando. Cotiza con tu lista de precios y deja el pedido
+      escrito. No es un menú de respuestas: es alguien que atiende, con nombre y voz propia.</p>
+
+    <div class="aviso" style="margin:0 0 14px;border-left:3px solid var(--lima)">
+      <b>Por dónde atiende:</b> WhatsApp (el número que ya usás) <b>o</b> Telegram. Lo elegís vos.
+      No hay otra aplicación que instalar: es el mismo mensajero que ya tenés en el celular.
+    </div>
+
+    <div class="precios">
+      <div class="plan"><div class="nom">A · Metalúrgica, taller u obra<small>Toma medidas, materiales y cantidad. Deja la orden escrita para producción.</small></div><div class="pre">Gs. 990.000/mes</div></div>
+      <div class="plan"><div class="nom">B · Comercio o tienda<small>Contesta consultas, dice precios y toma el pedido con datos de entrega.</small></div><div class="pre">Gs. 890.000/mes</div></div>
+      <div class="plan"><div class="nom">C · Consultorio o profesional<small>Agenda turnos, confirma asistencia y recuerda un día antes.</small></div><div class="pre">Gs. 1.200.000/mes</div></div>
+    </div>
+
+    <div class="dos">
+      <div class="caja si">
+        <h4>SÍ HACE</h4>
+        <ul>
+          <li>Atiende por <b>WhatsApp o Telegram</b>, el que elijas</li>
+          <li>Contesta <b>de voz a voz</b>: le hablás y te responde hablando</li>
+          <li>También por texto, si preferís escribir</li>
+          <li>Voz de mujer o de hombre, la que elijas</li>
+          <li>Cotiza con tu lista de precios</li>
+          <li>Deja el pedido escrito y ordenado</li>
+          <li>Toma los datos de entrega</li>
+          <li>Agenda y confirma turnos (versión C)</li>
+          <li>Pasa a una persona cuando no sabe algo</li>
+        </ul>
+      </div>
+      <div class="caja no">
+        <h4>NO HACE</h4>
+        <ul>
+          <li>No negocia el precio</li>
+          <li>No inventa precios ni plazos</li>
+          <li>No da consejos legales, médicos ni financieros</li>
+          <li>No reemplaza a tu gente en la caja</li>
+          <li>No carga stock ni gestiona envíos en la versión B</li>
+          <li>No garantiza entender guaraní mezclado con castellano</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ficha">
+      <div class="dato"><b>Instalación:</b> una tarde de trabajo</div>
+      <div class="dato"><b>Prueba:</b> 7 días</div>
+      <div class="dato"><b>Instalación sin cargo:</b> este mes</div>
+      <div class="dato"><b>Canal:</b> WhatsApp o Telegram</div>
+    </div>
+
+    <a class="btn" href="https://wa.me/595974393725?text=Quiero%20la%20secretar%C3%ADa%20con%20IA%20para%20mi%20negocio">Consultar la secretaría por WhatsApp</a>
+  </section>
+
+  <!-- 1B · AGENTES -->
+  <section class="prod" id="agentes">
+    <div class="num">PRODUCTO Nº 1B</div>
+    <h2>Agentes a medida</h2>
+    <p class="que">La secretaría atiende. Un agente a medida <b>trabaja dentro del sistema</b>: carga
+      pedidos, consulta stock, cobra y manda el comprobante, arma el informe del día o vigila vencimientos
+      y precios de la competencia.</p>
+
+    <div class="aviso" style="margin:0 0 14px;border-left:3px solid var(--lima)">
+      <b>Por dónde trabaja:</b> por WhatsApp o por Telegram, según lo que decida el cliente.
+      Responde por texto y de voz a voz.
+    </div>
+
+    <div class="precios">
+      <div class="plan"><div class="nom">Agente Esencial<small>Una tarea, un canal.</small></div><div class="pre">Gs. 1.500.000 + 690.000/mes</div></div>
+      <div class="plan"><div class="nom">Agente Pro<small>Hasta tres tareas y conexión con tu sistema (stock, planilla, CRM).</small></div><div class="pre">Gs. 3.500.000 + 1.200.000/mes</div></div>
+      <div class="plan"><div class="nom">Agente a medida<small>Multicanal y flujos internos entre áreas.</small></div><div class="pre">desde Gs. 6.500.000 + desde 1.900.000/mes</div></div>
+    </div>
+
+    <div class="dos">
+      <div class="caja si">
+        <h4>SÍ HACE</h4>
+        <ul>
+          <li>Toma pedidos y los deja cargados</li>
+          <li>Agenda, confirma y recuerda turnos</li>
+          <li>Cobra y manda el comprobante</li>
+          <li>Arma el informe del día o del mes</li>
+          <li>Vigila stock, vencimientos o precios de la competencia</li>
+          <li>Se conecta a tu sistema</li>
+          <li>Atiende por WhatsApp o Telegram, y responde de voz a voz</li>
+        </ul>
+      </div>
+      <div class="caja no">
+        <h4>NO HACE</h4>
+        <ul>
+          <li>No decide por vos</li>
+          <li>No inventa precios</li>
+          <li>No reemplaza a tu gente</li>
+          <li>No funciona sin datos reales del negocio</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ficha">
+      <div class="dato"><b>Diagnóstico:</b> 30 minutos, sin cargo</div>
+      <div class="dato"><b>Pago:</b> mitad al aprobar, mitad al entregar</div>
+      <div class="dato"><b>Primer mes de ajustes:</b> incluido</div>
+      <div class="dato"><b>Plazo:</b> 1 a 4 semanas según tamaño</div>
+    </div>
+
+    <a class="btn" href="https://wa.me/595974393725?text=Quiero%20un%20agente%20a%20medida%20para%20mi%20negocio">Pedir el diagnóstico sin cargo</a>
+  </section>
+
+  <!-- 2 · PÁGINAS WEB -->
+  <section class="prod" id="web">
+    <div class="num">PRODUCTO Nº 2</div>
+    <h2>Páginas web</h2>
+    <p class="que">Tu negocio en internet, con el pedido cayendo en tu WhatsApp. Desde una página de
+      presentación hasta una tienda con cobro automático.</p>
+
+    <div class="precios">
+      <div class="plan"><div class="nom">1 · Presentación<small>Una sola página: qué hacés, precios, contacto y botón a tu WhatsApp.</small></div><div class="pre">Gs. 1.200.000</div></div>
+      <div class="plan"><div class="nom">2 · Tienda con catálogo<small>Productos con fotos y precios, pedidos por WhatsApp y panel para cargar lo tuyo.</small></div><div class="pre">Gs. 2.800.000</div></div>
+      <div class="plan"><div class="nom">3 · Tienda completa<small>Todo lo anterior, más cobro automático para productos digitales.</small></div><div class="pre">desde Gs. 4.500.000</div></div>
+    </div>
+
+    <div class="dos">
+      <div class="caja si">
+        <h4>SÍ HACE</h4>
+        <ul>
+          <li>El pedido entra directo a tu WhatsApp</li>
+          <li>Panel para cargar productos sin llamarme</li>
+          <li>Funciona en celular y computadora</li>
+          <li>Cobro automático en la tienda completa, <b>solo para producto digital</b></li>
+          <li>Hospedaje y dominio a tu nombre</li>
+        </ul>
+      </div>
+      <div class="caja no">
+        <h4>NO HACE</h4>
+        <ul>
+          <li>No incluye el hospedaje: va a tu nombre, USD 5 a 10 por mes</li>
+          <li>El dominio se paga aparte</li>
+          <li>No entrega producto físico solo: eso se despacha a mano</li>
+          <li>No incluye fotos profesionales ni redacción de textos</li>
+          <li>No promete clientes ni posicionamiento en Google</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ficha">
+      <div class="dato"><b>Plazo:</b> 7 a 10 días hábiles</div>
+      <div class="dato"><b>Pago:</b> 50 % al aprobar el diseño, 50 % al publicar</div>
+      <div class="dato"><b>Instalación sin cargo:</b> el primer mes</div>
+      <div class="dato"><b>Mantenimiento:</b> Gs. 250.000/mes, opcional</div>
+    </div>
+
+    <a class="btn" href="https://wa.me/595974393725?text=Quiero%20una%20p%C3%A1gina%20web%20para%20mi%20negocio">Consultar por una página web</a>
+    <a class="btn sec" href="https://todoescapeivan.com/web/">Ver el detalle completo</a>
+  </section>
+
+  <!-- 3 · LIBROS -->
+  <section class="prod" id="libros">
+    <div class="num">PRODUCTO Nº 3</div>
+    <h2>Libros · pack 2x1</h2>
+    <p class="que">Los dos libros de Carlos Páez en un solo pack. El diagnóstico y la solución:
+      cómo un negocio real de 26 años se convirtió en un sistema que atiende, informa y vende solo.</p>
+
+    <div class="precios">
+      <div class="plan"><div class="nom">Pack 2x1 · los dos libros<small>Arquitectura Inversa del Negocio Digital (31 págs) + No empecé desde cero (82 págs, PDF y EPUB).</small></div><div class="pre">Gs. 50.000</div></div>
+    </div>
+
+    <div class="dos">
+      <div class="caja si">
+        <h4>SÍ INCLUYE</h4>
+        <ul>
+          <li>Los dos libros en PDF</li>
+          <li>El segundo también en EPUB</li>
+          <li>Entrega automática el mismo día</li>
+          <li>Garantía de 7 días</li>
+        </ul>
+      </div>
+      <div class="caja no">
+        <h4>NO INCLUYE</h4>
+        <ul>
+          <li>No se venden por separado</li>
+          <li>No es formato impreso</li>
+          <li>No incluye asesoría personal</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ficha">
+      <div class="dato"><b>Entrega:</b> automática, el mismo día</div>
+      <div class="dato"><b>Formato:</b> PDF y EPUB</div>
+      <div class="dato"><b>Comprobante:</b> no se pide, la verificación es por correo</div>
+    </div>
+
+    <a class="btn" href="https://wa.me/595974393725?text=Quiero%20el%20pack%20de%20los%20dos%20libros">Pedir el pack</a>
+    <a class="btn sec" href="https://todoescapeivan.com/libro/">Ver los libros</a>
+  </section>
+
+  <!-- 4 · AUDITORÍA -->
+  <section class="prod" id="auditoria">
+    <div class="num">PRODUCTO Nº 4</div>
+    <h2>Auditoría</h2>
+    <p class="que">Dos días de revisión y un informe con hallazgos en rojo (urgente), amarillo
+      (a mejorar) y verde (está bien). Qué tan expuesto está tu negocio en accesos, datos y cuentas.</p>
+
+    <div class="precios">
+      <div class="plan"><div class="nom">Chequeo PYME<small>90 minutos, seis preguntas, semáforo en una página. Se entrega en 48 horas.</small></div><div class="pre">Gs. 590.000</div></div>
+      <div class="plan"><div class="nom">Auditoría completa<small>Lo anterior más pruebas reales (se intenta sacar los precios al propio bot), informe completo y retest a 30 días.</small></div><div class="pre">Gs. 2.400.000</div></div>
+      <div class="plan"><div class="nom">Seguimiento<small>Revisión mensual, retest trimestral y aviso si algo cambia.</small></div><div class="pre">Gs. 390.000/mes</div></div>
+    </div>
+
+    <div class="dos">
+      <div class="caja si">
+        <h4>QUÉ REVISAMOS</h4>
+        <ul>
+          <li>Accesos: quién entra al WhatsApp, correo y sistema</li>
+          <li>Datos: qué guarda el sistema y dónde</li>
+          <li>Respaldos: si hay copia y si alguien probó restaurarla</li>
+          <li>El agente: si inventa precios o filtra información</li>
+          <li>Cuentas: quién es dueño del número, la página y el correo</li>
+          <li>Permisos: cuántos pueden tocar la configuración</li>
+        </ul>
+      </div>
+      <div class="caja no">
+        <h4>NO HACE</h4>
+        <ul>
+          <li>No es una auditoría contable</li>
+          <li>No certifica ante ningún organismo</li>
+          <li>No arregla lo que encuentra: lo informa</li>
+          <li>No cubre servidores de terceros ajenos al negocio</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ficha">
+      <div class="dato"><b>Si no hay nada que arreglar:</b> no se cobra</div>
+      <div class="dato"><b>Plazo:</b> 48 horas a 5 días</div>
+    </div>
+
+    <a class="btn" href="https://wa.me/595974393725?text=Quiero%20una%20auditor%C3%ADa%20de%20mi%20sistema">Consultar la auditoría</a>
+  </section>
+
+  <!-- 5 · TALENTOS -->
+  <section class="prod" id="talentos">
+    <div class="num">PRODUCTO Nº 5</div>
+    <h2>Registro de talentos</h2>
+    <p class="que">Una base de datos de talentos que se conecta con empresas. Cinco datos y quedás
+      registrado.</p>
+
+    <div class="precios">
+      <div class="plan"><div class="nom">Registro<small>Nombre, especialidad, años de experiencia, número y un comentario.</small></div><div class="pre">sin costo</div></div>
+    </div>
+
+    <div class="dos">
+      <div class="caja si">
+        <h4>SÍ HACE</h4>
+        <ul>
+          <li>Te deja en la base de talentos</li>
+          <li>Te presenta cuando una empresa busca tu perfil</li>
+        </ul>
+      </div>
+      <div class="caja no">
+        <h4>NO HACE</h4>
+        <ul>
+          <li><b>No promete empleo</b></li>
+          <li>No cobra nada, ni al talento ni a la empresa</li>
+          <li>No garantiza tiempos de respuesta</li>
+        </ul>
+      </div>
+    </div>
+    <p class="que" style="margin-top:8px;font-size:15px">Somos el puente entre el talento y la empresa. Nada más, y nada menos.</p>
+
+    <a class="btn" href="https://wa.me/595974393725?text=Quiero%20registrarme%20en%20la%20base%20de%20talentos">Registrarme</a>
+  </section>
+
+  <!-- 6 · CONSULTAS -->
+  <section class="prod" id="consultas">
+    <div class="num">PRODUCTO Nº 6</div>
+    <h2>Consultas</h2>
+    <p class="que">Preguntas abiertas sobre tiendas digitales, agentes, automatizaciones y páginas web.
+      Se contesta con el dato de lista; lo que no está en la lista se deriva a Carlos.</p>
+
+    <div class="precios">
+      <div class="plan"><div class="nom">Consulta<small>Cualquier duda sobre lo que hacemos o cómo se paga.</small></div><div class="pre">sin cargo</div></div>
+    </div>
+
+    <div class="dos">
+      <div class="caja si">
+        <h4>SÍ CONTESTAMOS</h4>
+        <ul>
+          <li>Precios y qué incluye cada producto</li>
+          <li>Cómo se paga y cómo se entrega</li>
+          <li>Qué conviene para tu tipo de negocio</li>
+        </ul>
+      </div>
+      <div class="caja no">
+        <h4>NO HACEMOS</h4>
+        <ul>
+          <li>No damos consejos legales, médicos ni financieros</li>
+          <li>No negociamos precios</li>
+          <li>No prometemos plazos que no están en la lista</li>
+        </ul>
+      </div>
+    </div>
+
+    <a class="btn" href="https://wa.me/595974393725?text=Tengo%20una%20consulta%20sobre%20los%20productos">Hacer una consulta</a>
+  </section>
+
+  <!-- CIERRE -->
+  <div class="cierre">
+    <h2>Cómo se compra</h2>
+    <div class="pago">
+      <p><b>1.</b> Elegís el producto y escribís al WhatsApp <b>+595 974 393 725</b>.</p>
+      <p><b>2.</b> Te paso el enlace de pago: transferencia (alias <b>+595 983 572 028</b>, Banco Familiar)
+        o BTC.</p>
+      <p><b>3.</b> Si es digital, la entrega es automática: el aviso del banco llega por correo y el
+        producto sale solo. Si es trabajo de taller, lo coordina Carlos.</p>
+    </div>
+    <a class="btn" href="https://wa.me/595974393725?text=Hola%2C%20quiero%20consultar%20por%20un%20producto">Escribinos por WhatsApp</a>
+    <a class="btn sec" href="/productos/estructura-productos.pdf">Descargar la estructura completa (PDF)</a>
+  </div>
+
+  <footer>
+    <div class="p1">TODOESCAPEIVAN - KAURE TIENDA DIGITAL - PARAGUAY POTENTE</div>
+    <div class="p2">CARLOS PAEZ HERNANDARIAS PARAGUAY</div>
+    <div class="p3">Atención: <b>+595 974 393 725</b> · Administración: <b>+595 983 572 028</b><br>
+      soporte@todoescapeivan.com · KAURE · Hernandarias, Paraguay</div>
+  </footer>
+
+</div>
+</body>
+</html>
